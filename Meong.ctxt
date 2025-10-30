@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Meong
+comment1.params=nama
+comment1.target=Meong(java.lang.String)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ moveWithKeys()
+comment4.params=
+comment4.target=void\ eatFood()
+comment5.params=
+comment5.target=void\ hitTrap()
+comment6.params=
+comment6.target=int\ getScore()
+numComments=7

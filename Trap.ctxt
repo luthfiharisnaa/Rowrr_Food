@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Trap
+comment1.params=damage
+comment1.target=Trap(int)
+comment2.params=world
+comment2.target=void\ addedToWorld(greenfoot.World)
+comment3.params=
+comment3.target=void\ act()
+comment4.params=
+comment4.target=int\ getDamage()
+comment5.params=s
+comment5.target=void\ setSpeed(int)
+numComments=6

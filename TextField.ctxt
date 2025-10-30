@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=TextField
+comment1.params=
+comment1.target=TextField()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ checkFocus()
+comment3.text=Mengecek\ jika\ TextField\ diklik
+comment4.params=
+comment4.target=void\ handleTyping()
+comment4.text=Menangani\ input\ keyboard
+comment5.params=
+comment5.target=void\ updateImage()
+comment5.text=Menggambar\ tampilan\ teks
+comment6.params=
+comment6.target=java.lang.String\ getText()
+comment7.params=newText
+comment7.target=void\ setText(java.lang.String)
+numComments=8
